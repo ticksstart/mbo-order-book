@@ -70,9 +70,9 @@ after that is the original event stream for NQM5, unchanged.
 
 - **A full week free:** the same NQ week (Sunday open to Friday close, overnight included, about 194 million events,
   2.4 GB) and one week for 13 other markets (ES, MNQ, MES, YM, MYM, gold, oil, the dollar, the 10-year note, SPXW and
-  Nasdaq-100 options, NVDA): [ticksstart.com/#sample](https://ticksstart.com/?utm_source=github&utm_medium=repo&utm_campaign=mbo-order-book#sample)
+  Nasdaq-100 options, NVDA): [ticksstart.com/free-week/](https://ticksstart.com/free-week/?utm_source=github&utm_medium=repo&utm_campaign=mbo-order-book)
 - **Full history** as weekly Parquet: NQ, MNQ, ES, MES, YM, MYM, gold, oil, bonds, options and 62 US stocks,
-  one-time purchase: [ticksstart.com](https://ticksstart.com/?utm_source=github&utm_medium=repo&utm_campaign=mbo-order-book#catalog)
+  one-time purchase: [ticksstart.com/pricing/](https://ticksstart.com/pricing/?utm_source=github&utm_medium=repo&utm_campaign=mbo-order-book)
 - **Buyer questions** (is it unmodified MDP 3.0? how big is NQ? which hours?):
   [ticksstart.com/answers/](https://ticksstart.com/answers/?utm_source=github&utm_medium=repo&utm_campaign=mbo-order-book)
 
